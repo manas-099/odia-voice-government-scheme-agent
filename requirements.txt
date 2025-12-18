@@ -1,0 +1,14 @@
+ipykernel
+python-dotenv
+structlog
+langchain
+langchain-community
+langchain-core
+langchain-groq
+langchain-google-genai
+fastapi
+uvicorn
+
+
+ 
+
